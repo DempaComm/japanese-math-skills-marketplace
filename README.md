@@ -27,7 +27,7 @@ codex plugin list --marketplace dempacomm --json
 
 ## 収録内容
 
-プラグイン `japanese-math-skills` **0.1.1** に、次の2スキルを同梱しています。
+プラグイン `japanese-math-skills` **0.2.0** に、次の2スキルを同梱しています。
 
 | スキル | 用途 |
 | --- | --- |
@@ -53,9 +53,9 @@ codex plugin add japanese-math-skills@dempacomm
 ## 出典とライセンス
 
 取得元は [DempaComm/japanese-math-skills](https://github.com/DempaComm/japanese-math-skills)
-の公開コミット `ae806c56fff2c8edaad307cec9e22c9ad6900baf`です。
+の公開コミット `2ed0ed6af3849caeab38e560913161c4350ef90b`です。
 [UPSTREAM.json](UPSTREAM.json)に取得コミット、Git blob の識別子、SHA-256を記録し、
-公開済みの237ファイルを無改変で同梱しています。プラグイン定義とアイコンを追加しました。
+公開済みの244ファイルを無改変で同梱しています。プラグイン定義とアイコンを追加しました。
 
 収録原文・日本語版・コーパスのCC BY 4.0表示と、元の英語スキルのMIT表示を保持しています。
 [ライセンス](LICENSE.md)、[元の出典表示](plugins/japanese-math-skills/ATTRIBUTION.md)を参照してください。

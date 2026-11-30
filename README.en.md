@@ -26,7 +26,7 @@ codex plugin list --marketplace dempacomm --json
 
 ## Included plugin
 
-`japanese-math-skills` version **0.1.1** installs both skills together:
+`japanese-math-skills` version **0.2.0** installs both skills together:
 
 | Skill | Purpose |
 | --- | --- |
@@ -53,9 +53,9 @@ automatically follow changes in the source repository.
 ## Source and license
 
 The source is [DempaComm/japanese-math-skills](https://github.com/DempaComm/japanese-math-skills)
-at public commit `ae806c56fff2c8edaad307cec9e22c9ad6900baf`.
+at public commit `2ed0ed6af3849caeab38e560913161c4350ef90b`.
 [UPSTREAM.json](UPSTREAM.json) records the revision, Git blob identities, and
-SHA-256 hashes. All 237 imported files are preserved byte for byte; the plugin
+SHA-256 hashes. All 244 imported files are preserved byte for byte; the plugin
 manifest and icon are additions. Local revision cases, chat history, and
 machine-specific configuration are excluded.
 

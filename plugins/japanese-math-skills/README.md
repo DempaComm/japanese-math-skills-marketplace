@@ -19,7 +19,8 @@
 
 [DempaComm marketplace](https://github.com/DempaComm/japanese-math-skills-marketplace)
 から2スキルとコーパスをまとめて導入できます。手順は[導入](#導入)を参照してください。
-初版 **v0.1.0**。ライセンスと適用範囲は [LICENSE.md](LICENSE.md)、著作者・出典・加工内容は [ATTRIBUTION.md](ATTRIBUTION.md) を参照。
+公開版 **v0.2.0** には、[六つの改稿例](skills/write-japanese-math/references/worked-revisions.md)、[入力とともに変わる対象の記述](skills/write-japanese-math/references/parameter-dependent-constructions.md)、[対訳稿とKichoの赤字の扱い](skills/write-japanese-math/references/workflow.md#対訳稿とkichoの赤字)を収録しています。
+ライセンスと適用範囲は [LICENSE.md](LICENSE.md)、著作者・出典・加工内容は [ATTRIBUTION.md](ATTRIBUTION.md) を参照。
 
 コーパスは34の文章上の役割を整理し、34件の用法確認済み例と408件の自動候補を分けている。改行をまたぐ検索、分野・定理環境による絞り込み、重複除外に対応する。詳しくは [コーパスの読み方](skills/write-japanese-math/references/corpus-method.md) と [文脈別辞書](skills/write-japanese-math/references/lexicon.md) を参照。
 

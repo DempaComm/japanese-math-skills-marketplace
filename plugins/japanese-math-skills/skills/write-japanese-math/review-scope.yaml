@@ -1,0 +1,4 @@
+version: 1
+# Execution mechanics only; every other file remains a review input.
+operations:
+  - references/validation.md

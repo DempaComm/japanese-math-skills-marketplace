@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.0 — 2026-11-30
+
+- Import all 244 source files from [v0.2.0](https://github.com/DempaComm/japanese-math-skills/releases/tag/v0.2.0) at commit `2ed0ed6af3849caeab38e560913161c4350ef90b`.
+- Bundle the writing and independent-review skills with the public Japanese corpus of 179 verified TeX files.
+- Add worked mathematical revisions, parameter-dependent constructions, selective redline acceptance and bilingual synchronization.
+
 ## 0.1.1 — 2026-10-08
 
 - Sync the public source to commit `ae806c56fff2c8edaad307cec9e22c9ad6900baf`.
