@@ -91,7 +91,7 @@ def main():
         require(hashlib.sha256((plugin / name).read_bytes()).hexdigest() == digest,
                 f"Original release hash changed: {name}")
 
-    expected_skills = {"write-japanese-math", "read-japanese-math"}
+    expected_skills = {"write-japanese-math", "check-japanese-math-compliance", "read-japanese-math"}
     skills = list((plugin / "skills").glob("*/SKILL.md"))
     require({skill.parent.name for skill in skills} == expected_skills, "Unexpected skill set")
     for skill in skills:

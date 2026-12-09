@@ -1,0 +1,4 @@
+interface:
+  display_name: "日本語数学原稿の規約点検"
+  short_description: "日本語の数学原稿を執筆規約と照合し、修正の影響を再検査する"
+  default_prompt: "$check-japanese-math-compliance を使い、指定した原稿を変更せずに規約違反と根拠を報告してください。"

@@ -1,5 +1,15 @@
 # 原稿検査の実行方法
 
+## 執筆規約の点検
+
+`tools/writing_compliance.py` がある場合は、ハーネスのルートで
+`uv run python tools/writing_compliance.py --paper paperN --template` の出力を新しい一時ファイルに保存する。
+`docs/WRITING-COMPLIANCE.md` に沿って記入し、`uv run python tools/writing_compliance.py --paper paperN --check FILE` で照合する。
+部分点検では両方に同じ `--focus paperN/main.tex:10-20` などを付ける。
+対応ツールがなければ必須規則ごとに点検範囲、所在、根拠、再検査の結果を作業メモに残す。
+
+## 組版と他の検査
+
 原稿単位・プロジェクト全体など、依頼の範囲に合う検査を選ぶ。原稿の状態確認に構造検査や相互参照の検査が含まれるときは、その出力を読み、詳しい診断が必要な項目だけ個別に調べる。検査中に入力が変わったときは、編集が落ち着いた版でやり直す。
 
 Kicho 原稿では `kicho check`、`kicho build` の順に実行する。両方を呼ぶプロジェクトのコマンドがある場合はそれを使い、ログと組版したページを確認する。増分ビルドの状態を保存し、生成済みPDFを再利用するときは、入力、PDFの内容、ツールの版を従来の記録と照合する。

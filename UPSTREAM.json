@@ -1,8 +1,8 @@
 {
   "repository": "https://github.com/DempaComm/japanese-math-skills",
-  "revision": "2ed0ed6af3849caeab38e560913161c4350ef90b",
+  "revision": "854b42071cf424fb5ef5ff754809e31c8c8b07ce",
   "plugin": "japanese-math-skills",
-  "plugin_version": "0.2.0",
+  "plugin_version": "0.3.0",
   "files": [
     {
       "path": ".gitignore",
@@ -30,15 +30,15 @@
     },
     {
       "path": "README.md",
-      "git_blob_sha1": "e0ef8bb99889033cdfa5082ab6a8f1d64e8a2a66",
-      "size": 8423,
-      "sha256": "13aae11d1fdcdc784211cec1d574ce7218596f6307a56251409af3caf98bba9f"
+      "git_blob_sha1": "1d082fbc640b1183b117abec4623232ce115696c",
+      "size": 9045,
+      "sha256": "37a665a66d2d299f46326bf206dee05c65c396805ff4c590285d248d5b973ded"
     },
     {
       "path": "VERSION",
-      "git_blob_sha1": "0ea3a944b399d25f7e1b8fe684d754eb8da9fe7f",
+      "git_blob_sha1": "0d91a54c7d439e84e3dd17d3594f1b2b6737f430",
       "size": 6,
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "d915cc95d6ca8f47ae297713ed46d4e5c5d99ddd29fc3c61e263bdf305f2b5b0"
     },
     {
       "path": "publication/collection-policy.md",
@@ -66,15 +66,39 @@
     },
     {
       "path": "release-manifest.json",
-      "git_blob_sha1": "3611d1f40d85b147cf9c6d8a584a95f42d05c76a",
-      "size": 31882,
-      "sha256": "55e9e76015123321605f19293bf94d9e8dd1a59fd0da61f148f32f062d49167d"
+      "git_blob_sha1": "f41668682f9d293189fda2e0d7a79b135fb3902a",
+      "size": 32516,
+      "sha256": "b27251eee3e607aa85d092ed921e47e55bcd6ec078328acdce482e2f28a0f897"
     },
     {
       "path": "scripts/build_release.py",
       "git_blob_sha1": "8b3a912991cb09f688feb5e77fc445e9894a4e56",
       "size": 3537,
       "sha256": "26636c3514c5e06dc0641b9c31d3a75827ea002316818eed992c3ede194f61ec"
+    },
+    {
+      "path": "skills/check-japanese-math-compliance/LICENSE.md",
+      "git_blob_sha1": "7bae8219b028693e270c154e77849d707dce3522",
+      "size": 1458,
+      "sha256": "b906f527b27666e67a8c2db599199ef05966fa1f52e73ebd53e798b2ec467d51"
+    },
+    {
+      "path": "skills/check-japanese-math-compliance/SKILL.md",
+      "git_blob_sha1": "a964535609d5b2d973a9a34bfb3ce028f8fd9099",
+      "size": 3579,
+      "sha256": "9b32b199de66619bcd7ee071d352e44b9f3e2c25e7eb02a890288d4a4f01c696"
+    },
+    {
+      "path": "skills/check-japanese-math-compliance/UPSTREAM-LICENSE.txt",
+      "git_blob_sha1": "b2fba918034cfce3d42ce9be6ddd498d73235421",
+      "size": 1073,
+      "sha256": "f3c924f5d1930cfe42aa0912735f22b0174da2459add8106e13337269d0811c8"
+    },
+    {
+      "path": "skills/check-japanese-math-compliance/agents/openai.yaml",
+      "git_blob_sha1": "146311a29d7e438fb789efa1bc3b238c170d8f4e",
+      "size": 329,
+      "sha256": "416d07db5318646f4f8a557b9ba10194603e26cc1878c365828fe3c7d0c9fe9e"
     },
     {
       "path": "skills/read-japanese-math/LICENSE.md",
@@ -114,9 +138,9 @@
     },
     {
       "path": "skills/write-japanese-math/SKILL.md",
-      "git_blob_sha1": "430616c818ed41ff26f0c0bfc5fa4516b55a1feb",
-      "size": 8755,
-      "sha256": "e10e5ced6d3ac1ae5831c883f4a50b6ffd539d2e017fd75819ebd038f2f02836"
+      "git_blob_sha1": "39d3931938a6b54d80a8302cbdd20250a1a67f6f",
+      "size": 7195,
+      "sha256": "1406be99cf73abce73994d5dba1eb20c68606d29ba37bf81206ce84523ae72e1"
     },
     {
       "path": "skills/write-japanese-math/UPSTREAM-LICENSE.txt",
@@ -1272,9 +1296,9 @@
     },
     {
       "path": "skills/write-japanese-math/references/japanese-style.md",
-      "git_blob_sha1": "cf30b85aa69926ba8da41ab2b09d42e57946a7e9",
-      "size": 4343,
-      "sha256": "55b12c0225142e9d7515aba72ae2f10c04321ab86d19bd61bf76a21983b47716"
+      "git_blob_sha1": "49c79ca133476c1343b89f839810ea2a7066a819",
+      "size": 4359,
+      "sha256": "5928e38c876808f242166467b9bacd20574e00aa942687794cc8715610e33867"
     },
     {
       "path": "skills/write-japanese-math/references/lexicon.json",
@@ -1287,6 +1311,12 @@
       "git_blob_sha1": "a30fe1b8d7c34f8cb35c080b960315092ce24921",
       "size": 26414,
       "sha256": "4a50ccf7df5cdffe2a5cbdeeb205d59d43ead3b34ac8bce416934a01418174d7"
+    },
+    {
+      "path": "skills/write-japanese-math/references/mandatory-rules.md",
+      "git_blob_sha1": "99d7adfb07b9e8ec3baf2c6fea97446250624ddb",
+      "size": 4233,
+      "sha256": "c5819e3bf7b356c3b885f8087618b3d15a9f0763940bef31a14a92a5fb1649d2"
     },
     {
       "path": "skills/write-japanese-math/references/manuscript-local-conventions.md",
@@ -1362,9 +1392,9 @@
     },
     {
       "path": "skills/write-japanese-math/references/validation.md",
-      "git_blob_sha1": "26dd9a94534fb2899acc95452b5712402a477d03",
-      "size": 1101,
-      "sha256": "666b8839d154754f1687d6d41458af5b82fbb9905bd4e632d8942fe94ada1efb"
+      "git_blob_sha1": "acb8fa481bd25bbbdab158b5649cb78267c294f4",
+      "size": 1723,
+      "sha256": "784df4196c26092aeb7d144b63aa49514d9d11577b4a013ade770cdd08592e92"
     },
     {
       "path": "skills/write-japanese-math/references/worked-revisions.md",
@@ -1374,9 +1404,9 @@
     },
     {
       "path": "skills/write-japanese-math/references/workflow.md",
-      "git_blob_sha1": "73d3cc2146afdf03fa4fd0ca55a6299894be6c8d",
-      "size": 8197,
-      "sha256": "6877c0cd38ce0409043bd9d0d8345409953b2295d49a2ad0da551de7fc822fc9"
+      "git_blob_sha1": "08d79015ae5fd72758f52614a253c1a41cb14114",
+      "size": 8246,
+      "sha256": "8373c0c505bd2183a9c6abbe52d12c21491d859501def37be8e947fd79c4b313"
     },
     {
       "path": "skills/write-japanese-math/review-scope.yaml",

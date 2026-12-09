@@ -1,8 +1,9 @@
 # 日本語数学文書用スキル
 
-既存の論文用スキルを基礎に、日本語の論文・解説・講義ノート向けに適応した2本。
+既存の論文用スキルを基礎に、日本語の論文・解説・講義ノート向けに適応した3本。
 
 - `write-japanese-math` — 執筆、和訳を伴う改稿、推敲。
+- [`check-japanese-math-compliance`](skills/check-japanese-math-compliance/SKILL.md) — 執筆者による規約点検と修正後の再検査。
 - `read-japanese-math` — 明示的に委任された独立レビュー。
 
 使い方の例
@@ -11,6 +12,8 @@
 
 > $write-japanese-math を使って第2節を推敲してください。定理の主張とラベルは変更しないでください。
 
+> $check-japanese-math-compliance を使って、この原稿を変更せずに、執筆規約に合わない箇所と根拠を示してください。
+
 > 別エージェントに $read-japanese-math を使わせ、凍結したこの原稿を editorial 方式でレビューしてください。
 
 169記事に属する179の公開TeXファイルの出典・用例・ハッシュを執筆スキルに同梱する。
@@ -18,7 +21,9 @@
 独立レビューは執筆者の作業履歴を渡さずに開始する必要がある。
 
 [DempaComm marketplace](https://github.com/DempaComm/japanese-math-skills-marketplace)
-から2スキルとコーパスをまとめて導入できます。手順は[導入](#導入)を参照してください。
+から3スキルとコーパスをまとめて導入できます。手順は[導入](#導入)を参照してください。
+**v0.3.0** では、初稿後に[必須規則](skills/write-japanese-math/references/mandatory-rules.md)を読み直し、構成・証明・文体・記法・引用・組版を順に点検します。点検のみの依頼では原稿を変更しません。
+
 公開版 **v0.2.0** には、[六つの改稿例](skills/write-japanese-math/references/worked-revisions.md)、[入力とともに変わる対象の記述](skills/write-japanese-math/references/parameter-dependent-constructions.md)、[対訳稿とKichoの赤字の扱い](skills/write-japanese-math/references/workflow.md#対訳稿とkichoの赤字)を収録しています。
 ライセンスと適用範囲は [LICENSE.md](LICENSE.md)、著作者・出典・加工内容は [ATTRIBUTION.md](ATTRIBUTION.md) を参照。
 
@@ -69,7 +74,7 @@ python3 viewer/serve.py
 ### Codex marketplaceから導入する
 
 [DempaComm marketplace](https://github.com/DempaComm/japanese-math-skills-marketplace)
-から **Japanese Math Skills** を導入すると、2スキルと用例コーパスを一緒に使えます。
+から **Japanese Math Skills** を導入すると、3スキルと用例コーパスを一緒に使えます。
 `codex plugin` に対応する Codex CLI で、次を実行します。
 
 ```sh
@@ -93,7 +98,7 @@ marketplace版は公開コミットのスナップショットなので、この
 
 ### ZIPで手動導入する
 
-ZIPを展開し、`skills/write-japanese-math` と `skills/read-japanese-math` の2フォルダを、利用環境のスキル探索ディレクトリに一緒にコピーします。レビュー用スキルが執筆基準を参照するため、2フォルダを隣接させてください。既存の同名スキルがある場合は、先に退避してから更新してください。ライセンスと出典の表示は各フォルダ内にも同梱しています。
+ZIPを展開し、`skills/write-japanese-math`、`skills/check-japanese-math-compliance` と `skills/read-japanese-math` の3フォルダを、利用環境のスキル探索ディレクトリに一緒にコピーします。規約点検用とレビュー用のスキルが執筆基準を参照するため、3フォルダを隣接させてください。既存の同名スキルがある場合は、先に退避してから更新してください。ライセンスと出典の表示は各フォルダ内にも同梱しています。
 
 ### コーパス検索ツール
 

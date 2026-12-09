@@ -27,14 +27,15 @@ codex plugin list --marketplace dempacomm --json
 
 ## 収録内容
 
-プラグイン `japanese-math-skills` **0.2.0** に、次の2スキルを同梱しています。
+プラグイン `japanese-math-skills` **0.3.0** に、次の3スキルを同梱しています。
 
 | スキル | 用途 |
 | --- | --- |
 | `write-japanese-math` | 日本語の数学論文・解説・講義ノートの執筆、改稿、推敲 |
+| `check-japanese-math-compliance` | 執筆者による規約点検と修正後の利用箇所の再検査 |
 | `read-japanese-math` | 明示的に委任された、凍結原稿の独立した文章レビュー |
 
-2スキルの相対参照を保持しているため、個別にフォルダを配置する必要はありません。
+3スキルの相対参照を保持しているため、個別にフォルダを配置する必要はありません。
 公開版の179 TeXファイル、出典・ハッシュ、文脈付き用例、検索ツールも含めています。
 検索には **Python 3.10以上**が必要で、追加Pythonパッケージは不要です。
 実際の原稿の組版には、そのプロジェクトのTeX環境を使います。
@@ -53,9 +54,9 @@ codex plugin add japanese-math-skills@dempacomm
 ## 出典とライセンス
 
 取得元は [DempaComm/japanese-math-skills](https://github.com/DempaComm/japanese-math-skills)
-の公開コミット `2ed0ed6af3849caeab38e560913161c4350ef90b`です。
+の公開コミット `854b42071cf424fb5ef5ff754809e31c8c8b07ce`です。
 [UPSTREAM.json](UPSTREAM.json)に取得コミット、Git blob の識別子、SHA-256を記録し、
-公開済みの244ファイルを無改変で同梱しています。プラグイン定義とアイコンを追加しました。
+公開済みの249ファイルを無改変で同梱しています。プラグイン定義とアイコンを追加しました。
 
 収録原文・日本語版・コーパスのCC BY 4.0表示と、元の英語スキルのMIT表示を保持しています。
 [ライセンス](LICENSE.md)、[元の出典表示](plugins/japanese-math-skills/ATTRIBUTION.md)を参照してください。

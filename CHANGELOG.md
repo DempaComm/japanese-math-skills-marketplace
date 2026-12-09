@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0 — 2026-12-09
+
+- Import all 249 files from [v0.3.0](https://github.com/DempaComm/japanese-math-skills/releases/tag/v0.3.0) at commit `854b42071cf424fb5ef5ff754809e31c8c8b07ce`.
+- Add `check-japanese-math-compliance`. The writer checks 17 rules after drafting, documents exceptions and revisits affected passages.
+- Preserve the separate, explicitly delegated independent review workflow.
+
 ## 0.2.0 — 2026-11-30
 
 - Import all 244 source files from [v0.2.0](https://github.com/DempaComm/japanese-math-skills/releases/tag/v0.2.0) at commit `2ed0ed6af3849caeab38e560913161c4350ef90b`.
