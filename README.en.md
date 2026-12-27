@@ -26,13 +26,18 @@ codex plugin list --marketplace dempacomm --json
 
 ## Included plugin
 
-`japanese-math-skills` version **0.3.0** installs three skills together.
+`japanese-math-skills` version **0.4.0** installs six skills together.
 
 | Skill | Purpose |
 | --- | --- |
 | `write-japanese-math` | Draft, revise, and polish Japanese mathematics papers, exposition, and lecture notes |
 | `check-japanese-math-compliance` | Check writing rules after drafting and verify repairs at affected passages |
 | `read-japanese-math` | Explicitly delegated independent exposition review of a frozen Japanese manuscript |
+| `audit-mathematical-proof` | Reconstruct a proof and locate gaps or unresolved dependencies |
+| `audit-math-translation` | Compare Japanese and English editions and trace accepted revisions |
+| `audit-math-citations` | Verify the source, hypotheses and application at each citation |
+
+The writing checklist has 23 shared rules and one language-specific rule. A standalone audit leaves the manuscript untouched. The condition tool reports range endpoints. Inspect intervening items in the typeset output.
 
 The package preserves the checker’s and reader’s relative references to the writer's shared
 guidance. It includes the public corpus of 179 TeX files, source records and
@@ -54,9 +59,9 @@ automatically follow changes in the source repository.
 ## Source and license
 
 The source is [DempaComm/japanese-math-skills](https://github.com/DempaComm/japanese-math-skills)
-at public commit `854b42071cf424fb5ef5ff754809e31c8c8b07ce`.
+at public commit `71d544283fd57d8b451b54a44cd4fb9fa2244288`.
 [UPSTREAM.json](UPSTREAM.json) records the revision, Git blob identities, and
-SHA-256 hashes. All 249 imported files are preserved byte for byte; the plugin
+SHA-256 hashes. All 263 imported files are preserved byte for byte; the plugin
 manifest and icon are additions. Local revision cases, chat history, and
 machine-specific configuration are excluded.
 
@@ -71,6 +76,8 @@ and [submission guide](https://developers.openai.com/plugins/deploy/submission).
 
 ```sh
 python3 tools/validate.py
+python3 -m unittest discover -s plugins/japanese-math-skills/tests -v
+python3 -m unittest discover -s plugins/japanese-math-skills/skills/check-japanese-math-compliance/scripts/tests -v
 python3 -m unittest discover -s plugins/japanese-math-skills/skills/write-japanese-math/scripts/tests -v
 python3 plugins/japanese-math-skills/skills/write-japanese-math/scripts/corpus.py --verify
 python3 plugins/japanese-math-skills/skills/write-japanese-math/scripts/rebuild_corpus.py --check

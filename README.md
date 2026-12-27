@@ -27,15 +27,20 @@ codex plugin list --marketplace dempacomm --json
 
 ## 収録内容
 
-プラグイン `japanese-math-skills` **0.3.0** に、次の3スキルを同梱しています。
+プラグイン `japanese-math-skills` **0.4.0** に、次の6スキルを同梱しています。
 
 | スキル | 用途 |
 | --- | --- |
 | `write-japanese-math` | 日本語の数学論文・解説・講義ノートの執筆、改稿、推敲 |
 | `check-japanese-math-compliance` | 執筆者による規約点検と修正後の利用箇所の再検査 |
 | `read-japanese-math` | 明示的に委任された、凍結原稿の独立した文章レビュー |
+| `audit-mathematical-proof` | 証明の仮定・推論・依存先を調べ、根拠が不足する箇所を示す |
+| `audit-math-translation` | 日英の対訳を両方向に読み、脱落・追加・採用した修正を照合する |
+| `audit-math-citations` | 引用ごとに書誌・原典の主張・仮定とその適用を確かめる |
 
-3スキルの相対参照を保持しているため、個別にフォルダを配置する必要はありません。
+執筆者の点検は共通23項目と言語別の1項目です。監査だけを依頼した場合は原稿を変更しません。条件の範囲参照では両端を抽出し、途中の項と表示順を組版結果で確認します。
+
+6スキルの相対参照を保持しているため、個別にフォルダを配置する必要はありません。
 公開版の179 TeXファイル、出典・ハッシュ、文脈付き用例、検索ツールも含めています。
 検索には **Python 3.10以上**が必要で、追加Pythonパッケージは不要です。
 実際の原稿の組版には、そのプロジェクトのTeX環境を使います。
@@ -54,9 +59,9 @@ codex plugin add japanese-math-skills@dempacomm
 ## 出典とライセンス
 
 取得元は [DempaComm/japanese-math-skills](https://github.com/DempaComm/japanese-math-skills)
-の公開コミット `854b42071cf424fb5ef5ff754809e31c8c8b07ce`です。
+の公開コミット `71d544283fd57d8b451b54a44cd4fb9fa2244288`です。
 [UPSTREAM.json](UPSTREAM.json)に取得コミット、Git blob の識別子、SHA-256を記録し、
-公開済みの249ファイルを無改変で同梱しています。プラグイン定義とアイコンを追加しました。
+公開済みの263ファイルを無改変で同梱しています。プラグイン定義とアイコンを追加しました。
 
 収録原文・日本語版・コーパスのCC BY 4.0表示と、元の英語スキルのMIT表示を保持しています。
 [ライセンス](LICENSE.md)、[元の出典表示](plugins/japanese-math-skills/ATTRIBUTION.md)を参照してください。
@@ -70,6 +75,8 @@ codex plugin add japanese-math-skills@dempacomm
 
 ```sh
 python3 tools/validate.py
+python3 -m unittest discover -s plugins/japanese-math-skills/tests -v
+python3 -m unittest discover -s plugins/japanese-math-skills/skills/check-japanese-math-compliance/scripts/tests -v
 python3 -m unittest discover -s plugins/japanese-math-skills/skills/write-japanese-math/scripts/tests -v
 python3 plugins/japanese-math-skills/skills/write-japanese-math/scripts/corpus.py --verify
 python3 plugins/japanese-math-skills/skills/write-japanese-math/scripts/rebuild_corpus.py --check

@@ -21,3 +21,7 @@ Haruhisa Enomoto の [math-paper-skills](https://github.com/haruhisa-enomoto/mat
 参照版のファイルごとのハッシュは [upstream-manifest.json](skills/write-japanese-math/references/upstream-manifest.json)、適応の内容は [adaptation.md](skills/write-japanese-math/references/adaptation.md) に記録しています。日本語版は独立して保守します。
 
 公開用コピーの例外：`2023-12-01-02` のTeXコメント1行から個人情報を除去し、空行として行番号を保っています。残る178ファイルは無改変です。収録マニフェストには公開用コピーのハッシュ、取得原文のハッシュ、加工箇所を区別して記録しています。元サイトの原稿は変更していません。
+
+## v0.4.0 の追加分
+
+証明・対訳・引用の監査手順、対訳・引用・条件列の抽出プログラム、架空の入力を使ったテストを追加しました。収録原文、台帳、用例データの内容は維持しています。

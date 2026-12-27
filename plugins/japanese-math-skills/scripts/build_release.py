@@ -10,14 +10,14 @@ FILES = ['README.md', 'LICENSE.md', 'ATTRIBUTION.md', 'VERSION', '検索.command
          'publication/inventory.json', 'publication/inventory.md',
          'publication/collection-policy.md', 'publication/validation.md',
          'viewer/build.py', 'viewer/serve.py', 'viewer/tests/purpose-filter.cjs',
-         'scripts/build_release.py']
+         'scripts/build_release.py', 'tests/test_audit_tools.py']
 DIRS = ['skills', 'LICENSES', 'viewer/dist']
 
 def main():
     paths = {ROOT / name for name in FILES}
     for name in DIRS:
         paths.update(p for p in (ROOT / name).rglob('*') if p.is_file()
-                     and '__pycache__' not in p.parts and p.suffix != '.pyc')
+                     and p.name != '.DS_Store' and '__pycache__' not in p.parts and p.suffix != '.pyc')
     payload = {}
     for p in sorted(paths):
         rel = p.relative_to(ROOT).as_posix()

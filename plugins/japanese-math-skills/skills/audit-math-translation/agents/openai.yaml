@@ -1,0 +1,4 @@
+interface:
+  display_name: "日英対訳の照合"
+  short_description: "底本と訳稿の主張・証明・図・引用と赤字の採否を双方向に照合する"
+  default_prompt: "$audit-math-translation で指定された底本と訳稿を双方向に照合し、欠落・追加・意味の変化を両方の位置付きで報告してください。"

@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "japanese-math-skills",
-  "version": "0.3.0",
-  "description": "日本語数学文書の執筆・改稿、規約点検、明示的に委任された独立した文章レビュー、出典付き用例コーパスの検索。",
+  "version": "0.4.0",
+  "description": "日本語数学文書の執筆・改稿、規約点検、証明・対訳・引用の監査、明示的に委任された独立した文章レビュー、出典付き用例コーパスの検索。",
   "author": {
     "name": "DempaComm",
     "url": "https://github.com/DempaComm"
@@ -10,21 +10,21 @@
   "homepage": "https://github.com/DempaComm/japanese-math-skills-marketplace",
   "repository": "https://github.com/DempaComm/japanese-math-skills-marketplace",
   "license": "CC-BY-4.0 AND MIT",
-  "keywords": ["mathematics", "japanese", "latex", "writing", "review", "corpus"],
+  "keywords": ["mathematics", "japanese", "latex", "writing", "review", "audits", "corpus"],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Japanese Math Skills",
         "shortDescription": "日本語の数学文書を執筆・レビュー",
-        "longDescription": "日本語の数学論文・解説・講義ノートを執筆、改稿、推敲するスキル、執筆者が初稿後に17項目を点検するスキル、明示的に委任された独立した文章レビュー用スキルを一緒に導入します。公開版の179 TeXファイル、出典とハッシュ、文脈付き用例、検索ツールを同梱します。用例検索にはPython 3.10以上が必要で、追加Pythonパッケージは不要です。実際の原稿の組版には、そのプロジェクトのTeX環境を使います。文章レビュー、用例の確認、ソフトウェア検査は数学的証明の正しさを認定しません。収録内容はCC BY 4.0と継承したMITライセンスに従います。",
+        "longDescription": "日本語の数学論文・解説・講義ノートを執筆、改稿、推敲するスキル、執筆者が初稿後に24項目を点検するスキル、明示的に委任された独立した文章レビュー用スキルを一緒に導入します。証明の妥当性、日英対訳、引用の適用を調べる監査3本と条件列の抽出ツールを含みます。公開版の179 TeXファイル、出典とハッシュ、文脈付き用例、検索ツールを同梱します。用例検索にはPython 3.10以上が必要で、追加Pythonパッケージは不要です。実際の原稿の組版には、そのプロジェクトのTeX環境を使います。文章レビュー、用例の確認、ソフトウェア検査は数学的証明の正しさを認定しません。収録内容はCC BY 4.0と継承したMITライセンスに従います。",
         "developerName": "DempaComm",
         "category": "Productivity",
-        "capabilities": ["Writing", "Rule checks", "Exposition review", "Corpus search"],
+        "capabilities": ["Writing", "Rule checks", "Exposition review", "Proof, translation and citation audits", "Corpus search"],
         "websiteURL": "https://github.com/DempaComm/japanese-math-skills-marketplace",
         "supportURL": "https://github.com/DempaComm/japanese-math-skills-marketplace/issues",
         "defaultPrompt": [
           "数学的な内容と著者の判断を保ってこの日本語原稿を推敲し、執筆規約の点検と修正箇所の再確認まで進めてください。",
-          "独立したレビュアーに、凍結した日本語数学原稿を editorial 方式で文章レビューさせてください。",
+          "この原稿を変更せずに引用を原典と照合し、仮定と適用箇所を確認してください。",
           "日本語数学文書の用例コーパスから、「1の分割」の説明に使える文脈付きの例を探してください。"
         ],
         "brandColor": "#126B5B",

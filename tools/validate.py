@@ -92,6 +92,14 @@ def main():
                 f"Original release hash changed: {name}")
 
     expected_skills = {"write-japanese-math", "check-japanese-math-compliance", "read-japanese-math"}
+    expected_skills.update({"audit-mathematical-proof", "audit-math-translation", "audit-math-citations"})
+    checklist, = (plugin / "skills").glob("write-*/references/mandatory-rules.md")
+    rule_ids = re.findall(r"^- \*\*([a-z]+\.[a-z-]+)\*\* .+$", checklist.read_text(), re.M)
+    require(len(rule_ids) == len(set(rule_ids)) == 24, "Incomplete or duplicate writing rules")
+    for script in ("audit-math-citations/scripts/citation_inventory.py",
+                   "audit-math-translation/scripts/compare_editions.py",
+                   "check-japanese-math-compliance/scripts/condition_inventory.py"):
+        require((plugin / "skills" / script).is_file(), f"Missing inventory tool: {script}")
     skills = list((plugin / "skills").glob("*/SKILL.md"))
     require({skill.parent.name for skill in skills} == expected_skills, "Unexpected skill set")
     for skill in skills:

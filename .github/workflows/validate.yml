@@ -19,6 +19,8 @@ jobs:
         with:
           node-version: '22'
       - run: python3 tools/validate.py
+      - run: python3 -m unittest discover -s plugins/japanese-math-skills/tests -v
+      - run: python3 -m unittest discover -s plugins/japanese-math-skills/skills/check-japanese-math-compliance/scripts/tests -v
       - run: python3 -m unittest discover -s plugins/japanese-math-skills/skills/write-japanese-math/scripts/tests -v
       - run: python3 plugins/japanese-math-skills/skills/write-japanese-math/scripts/corpus.py --verify
       - run: python3 plugins/japanese-math-skills/skills/write-japanese-math/scripts/rebuild_corpus.py --check

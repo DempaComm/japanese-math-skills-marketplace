@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0 — 2026-12-27
+
+- Import all 263 files from [v0.4.0](https://github.com/DempaComm/japanese-math-skills/releases/tag/v0.4.0) at commit `71d544283fd57d8b451b54a44cd4fb9fa2244288`.
+- Add separate proof, translation and citation audits and check 24 writing rules.
+- Validate the bundled inventory tools and run synthetic tests. Test the condition inventory and range endpoints in CI.
+
 ## 0.3.0 — 2026-12-09
 
 - Import all 249 files from [v0.3.0](https://github.com/DempaComm/japanese-math-skills/releases/tag/v0.3.0) at commit `854b42071cf424fb5ef5ff754809e31c8c8b07ce`.

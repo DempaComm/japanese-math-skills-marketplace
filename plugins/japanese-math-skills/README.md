@@ -1,10 +1,13 @@
 # 日本語数学文書用スキル
 
-既存の論文用スキルを基礎に、日本語の論文・解説・講義ノート向けに適応した3本。
+日本語の論文・解説・講義ノートの執筆、点検、監査に使える6本のスキルを収録しています。
 
 - `write-japanese-math` — 執筆、和訳を伴う改稿、推敲。
 - [`check-japanese-math-compliance`](skills/check-japanese-math-compliance/SKILL.md) — 執筆者による規約点検と修正後の再検査。
 - `read-japanese-math` — 明示的に委任された独立レビュー。
+- [`audit-mathematical-proof`](skills/audit-mathematical-proof/SKILL.md) — 証明を仮定と量化に戻って検証し、根拠の不足と影響を示す。
+- [`audit-math-translation`](skills/audit-math-translation/SKILL.md) — 日英両方向の脱落・追加・意味の違いと採用した修正を照合する。
+- [`audit-math-citations`](skills/audit-math-citations/SKILL.md) — 各引用の書誌・原典の主張・仮定・適用を確認する。
 
 使い方の例
 
@@ -21,7 +24,11 @@
 独立レビューは執筆者の作業履歴を渡さずに開始する必要がある。
 
 [DempaComm marketplace](https://github.com/DempaComm/japanese-math-skills-marketplace)
-から3スキルとコーパスをまとめて導入できます。手順は[導入](#導入)を参照してください。
+から6スキルとコーパスをまとめて導入できます。手順は[導入](#導入)を参照してください。
+**v0.4.0** で証明・対訳・引用の監査を追加しました。執筆者の点検は共通23項目と日本語の文末の計24項目です。[条件列の抽出](skills/check-japanese-math-compliance/scripts/condition_inventory.py)では `\crefrange` などの両端を拾います。途中の項と表示順は組版結果で確認します。
+
+> $audit-math-citations で補題2の引用を原典と照合し、どの仮定がどこで満たされるかを原稿を変えずに示してください。
+
 **v0.3.0** では、初稿後に[必須規則](skills/write-japanese-math/references/mandatory-rules.md)を読み直し、構成・証明・文体・記法・引用・組版を順に点検します。点検のみの依頼では原稿を変更しません。
 
 公開版 **v0.2.0** には、[六つの改稿例](skills/write-japanese-math/references/worked-revisions.md)、[入力とともに変わる対象の記述](skills/write-japanese-math/references/parameter-dependent-constructions.md)、[対訳稿とKichoの赤字の扱い](skills/write-japanese-math/references/workflow.md#対訳稿とkichoの赤字)を収録しています。
@@ -74,7 +81,7 @@ python3 viewer/serve.py
 ### Codex marketplaceから導入する
 
 [DempaComm marketplace](https://github.com/DempaComm/japanese-math-skills-marketplace)
-から **Japanese Math Skills** を導入すると、3スキルと用例コーパスを一緒に使えます。
+から **Japanese Math Skills** を導入すると、6スキルと用例コーパスを一緒に使えます。
 `codex plugin` に対応する Codex CLI で、次を実行します。
 
 ```sh
@@ -100,6 +107,8 @@ marketplace版は公開コミットのスナップショットなので、この
 
 ZIPを展開し、`skills/write-japanese-math`、`skills/check-japanese-math-compliance` と `skills/read-japanese-math` の3フォルダを、利用環境のスキル探索ディレクトリに一緒にコピーします。規約点検用とレビュー用のスキルが執筆基準を参照するため、3フォルダを隣接させてください。既存の同名スキルがある場合は、先に退避してから更新してください。ライセンスと出典の表示は各フォルダ内にも同梱しています。
 
+監査を使う場合は `skills` 内で `audit-` から始まる該当フォルダも追加します。同名の監査スキルを手動で導入済みなら、使う版を一つ選んでください。条件列・引用・対訳の抽出には Python 3.10 以上の標準ライブラリを使います。
+
 ### コーパス検索ツール
 
 検索ツールには **Python 3.10以上**が必要です。追加PythonパッケージやTeXのインストールは不要です。閲覧にはJavaScriptが有効なブラウザを使います。検索・閲覧コマンドは、このREADMEがあるパッケージのルートで実行してください。
@@ -111,6 +120,17 @@ python3 skills/write-japanese-math/scripts/corpus.py '1の分割' --literal --ti
 ```
 
 「1の分割」「局所有限性」「well-defined」は登録された別表記も検索します。本文CLIでは `--literal`、画面では「入力どおりに探す」で展開を無効にできます。CLIの既定は2020年以降で、`--tier all` は全年代です。
+
+## 配布版の検査
+
+展開先のルートで次のコマンドを実行できます。抽出ツールは候補を示します。証明の正否、対訳の意味、引用の妥当性は関連箇所を読んで判断します。
+
+```sh
+python3 -B -m unittest discover -s tests
+python3 -B -m unittest discover -s skills/check-japanese-math-compliance/scripts/tests
+python3 -B -m unittest discover -s skills/write-japanese-math/scripts/tests
+node viewer/tests/purpose-filter.cjs
+```
 
 ## 初版の検証と限界
 

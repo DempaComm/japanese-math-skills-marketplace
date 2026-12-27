@@ -1,0 +1,4 @@
+interface:
+  display_name: "数学文献と引用の監査"
+  short_description: "数学の引用ごとに書誌・原典の主張・仮定・本稿での適用を照合する"
+  default_prompt: "$audit-math-citations で引用を原典と照合し、確認した根拠、適用条件、未確認の箇所を分けて報告してください。"

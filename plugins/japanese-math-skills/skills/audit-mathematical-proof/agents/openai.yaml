@@ -1,0 +1,4 @@
+interface:
+  display_name: "数学の証明監査"
+  short_description: "定理の量化・仮定・依存先をたどり、証明の論理と不足箇所を調べる"
+  default_prompt: "$audit-mathematical-proof でこの証明を検証し、最初に根拠が不足する箇所と結論への影響を原稿を変えずに報告してください。"
